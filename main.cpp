@@ -29,7 +29,7 @@ string get_s(string Path){
 
 int main(){
 
-    string s = get_s("Task2/1986.txt");
+    string s = get_s("Task2/5129.txt");
     set<string> subs{"you", "all"};
     int m = 3;
     vector<int>ind;
